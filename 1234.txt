@@ -39,6 +39,14 @@ CCTV-15音乐,http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test2025100
 CCTV-16奥林匹克,http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 CCTV-17农业农村,http://38.75.136.137:98/gslb/dsqbv/cctv17hd.m3u8?auth=test20251009
 
+華視界,#genre#
+
+9紀錄,webview://https://huashijie.tv/index.php/live/play/id/390.html
+
+10科教,webview://https://huashijie.tv/index.php/live/play/id/391.html
+
+13新聞,webview://https://huashijie.tv/index.php/live/play/id/394.html
+
 2026央視新聞,#genre#
 
 9紀錄,webview://https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=7252237247689203957
