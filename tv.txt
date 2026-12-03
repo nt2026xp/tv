@@ -36,6 +36,9 @@ TVBS新聞,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 中視,http://211.23.95.147:18881/live/dtv1_h265.ts
 台視,http://211.23.95.147:18881/live/dtv14_h265.ts
 
+謝安琪-鍾無艷,https://youtu.be/8IcZERfrl-4?si=xDLve5qYh1RX_IIX
+謝安琪-囍帖街,https://m.youtube.com/watch?v=40RaRER4IaI
+謝安琪-人妻的偽術,https://m.youtube.com/watch?v=8wDFWZYvfPc
 
 少年-夢然,https://youtu.be/HIlvYtwrJyk?si=xaMES8khodO613Yk
 一笑江湖,https://www.youtube.com/watch?v=g8Aagss4bnk
