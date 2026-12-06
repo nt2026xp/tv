@@ -39,27 +39,6 @@ CCTV-15音乐,http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test2025100
 CCTV-16奥林匹克,http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 CCTV-17农业农村,http://38.75.136.137:98/gslb/dsqbv/cctv17hd.m3u8?auth=test20251009
 
-央視頻央視,#genre#
-
-CCTV1,https://iptv.catvod.com/pj/live/381.m3u8?exp=1796969423&sig=34cfcc7afb845d8dbc1d10b911912dd2ec9df18eee15870ac75f89b979a1871a
-CCTV2,https://iptv.catvod.com/pj/live/382.m3u8?exp=1796969423&sig=5b1c0d3e9db41dbaa411fec6ebc7570155b3f739cbde8ecd9946ab73f23902de
-CCTV3,https://iptv.catvod.com/pj/live/383.m3u8?exp=1796969423&sig=b55657cbd2061f3867e018c7104f1625f550c69ffe84059b1b74a433ae6cd1ed
-CCTV4,https://iptv.catvod.com/pj/live/384.m3u8?exp=1796969423&sig=80aa1718c3c8a3ef7cb19d9c419c999d461bd2c4c06463379bb08085cee7afeb
-CCTV5,https://iptv.catvod.com/pj/live/385.m3u8?exp=1796969423&sig=b6836c1fa0cd52354258c959606087058b56d2981c2307f2bd5c89507301515c
-CCTV5+,https://iptv.catvod.com/pj/live/386.m3u8?exp=1796969423&sig=0f04f0cd4ecaba4b680c6bb6d388a5e746715abbda131cf25353f2b0d07d2907
-CCTV6,https://iptv.catvod.com/pj/live/387.m3u8?exp=1796969423&sig=65066258477e04e61fc9b1b9c9972b41f2ebef1a17520ce21ef59fa121e00d3e
-CCTV7,https://iptv.catvod.com/pj/live/388.m3u8?exp=1796969423&sig=aa3a4b55f38f1f332e775de890639f5e0bde924507ecf9c92bc6bfb903e83922
-CCTV8,https://iptv.catvod.com/pj/live/389.m3u8?exp=1796969423&sig=4ec31358cff4d9a040afb134e09622496c36d43de0d1c1f62deb81e19e9064d5
-CCTV9,https://iptv.catvod.com/pj/live/390.m3u8?exp=1796969423&sig=b109821f4632812db3046556c08c90c196a7fdd91d8abae713844fafc54e2100
-CCTV10,https://iptv.catvod.com/pj/live/391.m3u8?exp=1796969423&sig=b4ff048800b6177b0ffa41bb3c1c68203743b985f738da4ce524ec5358091beb
-CCTV11,https://iptv.catvod.com/pj/live/392.m3u8?exp=1796969423&sig=05df2bf4f9696e40dfebfd73caadfbe1980c18024a6f2a193d3a86d347bcdc7c
-CCTV12,https://iptv.catvod.com/pj/live/393.m3u8?exp=1796969423&sig=349273d61a8449edc547f808c4c9d1392205a56f155ecd0007b8be34022601ac
-CCTV13,https://iptv.catvod.com/pj/live/394.m3u8?exp=1796969423&sig=fdc70bcdef3cd266342444c816055a135601e9d35e67b5d5b8c874556f669e65
-CCTV14,https://iptv.catvod.com/pj/live/395.m3u8?exp=1796969423&sig=ac7435795266da0c0a9830f9440a179fe12513c6e42aeda8cb84cd95d979d09a
-CCTV15,https://iptv.catvod.com/pj/live/396.m3u8?exp=1796969423&sig=afda3f39fc88d53f14c1161060859b8ca016544d173e3795b7ec5f520627ad8e
-CCTV16,https://iptv.catvod.com/pj/live/397.m3u8?exp=1796969423&sig=b097c78fe6f45158f428aa78a39b1bbf303314e626cc28ea655b192f88192348
-CCTV17,https://iptv.catvod.com/pj/live/398.m3u8?exp=1796969423&sig=667b1fd74bff54aa6a6669be5fb107b3b171a58c6f422b363e602473ebccb0d0
-
 2026央視新聞,#genre#
 
 9紀錄,webview://https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=7252237247689203957
