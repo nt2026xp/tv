@@ -1,3 +1,9 @@
+
+freetv tg群https://t.me/freetv_chat
+
+freetv通知頻道 https://t.me/freetv_us_ci
+
+
 wjecee/tv-go:latest
 
 3000    /live.m3u
