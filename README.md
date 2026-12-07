@@ -82,6 +82,9 @@ mytv https://t.me/mytv_android
 
 iptv直播源總部 https://t.me/iptvorganization
 
+iptv研究所
+https://t.me/Q_IPTV
+
 影視TV https://t.me/fongmi_release
 
 ================
