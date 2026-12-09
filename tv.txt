@@ -136,7 +136,8 @@ TBS NEWS DIG,https://www.youtube.com/live/Anr15FA9OCI
 大阪道頓堀,https://www.youtube.com/watch?v=7ls-RzfPWKU
 東京歌舞伎町1,https://www.youtube.com/watch?v=DjdUEyjx8GM
 東京歌舞伎町2,https://www.youtube.com/watch?v=gFRtAAmiFbE
-
+草津温泉「湯畑」湯滝前,https://www.youtube.com/watch?v=caahuMvVxsw
+草津温泉（移動式),https://www.youtube.com/watch?v=UoXnQwbcQQs
 渋谷交差点,https://www.youtube.com/watch?v=dfVK7ld38Ys
 富士山忍野八海,https://www.youtube.com/watch?v=PxzwnWh1dKk
 
