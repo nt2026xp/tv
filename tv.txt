@@ -129,15 +129,13 @@ TBS NEWS DIG,https://www.youtube.com/live/Anr15FA9OCI
 関西24時間配信,https://www.youtube.com/watch?v=3Z7ZOgCT4SU
 メ～テレ NEWS LIVE 24,https://www.youtube.com/watch?v=-C6FE2m7kX8
 北海道ニュース24,https://www.youtube.com/live/tvgbZZYS4Nk
-広島ニュース24,https://www.youtube.com/watch?v=JqV_MewrJfU
+広島ニュース24,https://www.youtube.com/watch?v=e2pgLUmaxGs
 日テレNEWS,https://www.youtube.com/watch?v=t9kwjZBLI-A
 福岡TNCニュースLIVE,https://www.youtube.com/watch?v=A76bj7NZSs0
 北海道函館山,https://www.youtube.com/watch?v=s--MDmshT3I
 東京歌舞伎町1,https://www.youtube.com/watch?v=DjdUEyjx8GM
 東京歌舞伎町2,https://www.youtube.com/watch?v=gFRtAAmiFbE
-渋谷交差点1,https://www.youtube.com/watch?v=dfVK7ld38Ys
-渋谷交差点2,https://www.youtube.com/watch?v=8H3nRCFVR6Y
-草津温泉,https://www.youtube.com/watch?v=GrEEoEmmrKs
+渋谷交差点,https://www.youtube.com/watch?v=dfVK7ld38Ys
 富士山忍野八海,https://www.youtube.com/watch?v=PxzwnWh1dKk
 
 
