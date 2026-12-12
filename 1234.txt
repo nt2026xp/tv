@@ -335,13 +335,6 @@ CCTV-怀旧剧场,webview://https://www.yangshipin.cn/tv/home?pid=600099620
 黑龙江卫视,webview://https://www.yangshipin.cn/tv/home?pid=600002498
 
 
-电视央卫视直接源:
-
-
-http://xiang.hyperphp.com/quan.txt
-
-
-
 全網通央視,#genre#
 
 CCTV1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
