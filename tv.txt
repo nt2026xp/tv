@@ -132,7 +132,6 @@ TBS NEWS DIG,https://www.youtube.com/live/Anr15FA9OCI
 北海道函館山,https://www.youtube.com/watch?v=s--MDmshT3I
 北海道札幌,https://www.youtube.com/watch?v=wRYonRnKsKw
 北海道大通公園,https://www.youtube.com/watch?v=kfIQBC0hrII
-大阪道頓堀,https://www.youtube.com/watch?v=7ls-RzfPWKU
 東京歌舞伎町1,https://www.youtube.com/watch?v=DjdUEyjx8GM
 東京歌舞伎町2,https://www.youtube.com/watch?v=gFRtAAmiFbE
 草津温泉「湯畑」湯滝前,https://www.youtube.com/watch?v=caahuMvVxsw
