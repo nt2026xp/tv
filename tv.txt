@@ -138,7 +138,9 @@ TBS NEWS DIG,https://www.youtube.com/live/Anr15FA9OCI
 草津温泉（移動式),https://www.youtube.com/watch?v=UoXnQwbcQQs
 渋谷交差点,https://www.youtube.com/watch?v=dfVK7ld38Ys
 富士山忍野八海,https://www.youtube.com/watch?v=PxzwnWh1dKk
-
+洞爺湖1,https://www.youtube.com/watch?v=f25Mib6JY98
+洞爺湖2,https://www.youtube.com/watch?v=Us2wdYlKZlI
+札幌もいわ山,https://www.youtube.com/watch?v=0W-sxbJ-6AM
 
 家政婦三田1-11,#genre#
 
