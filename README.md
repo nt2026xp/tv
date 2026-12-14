@@ -33,9 +33,10 @@ UA：
 
 okHttp/Mod-1.5.0.0
 
-============================================ 
+======================
 
 (垃圾群) 夏天 https://t.me/mmejo
+
 (垃圾群) FM影視 https://t.me/fongmi_official
 
 (垃圾群) 肥羊影音数码综合分享 https://t.me/feiyangdigital
@@ -49,6 +50,8 @@ okHttp/Mod-1.5.0.0
 (垃圾群) pixman群 https://t.me/pixman_io
 
 (垃圾群)IPTV直播源总部 https://t.me/iptvofficalgroup
+
+IPTV https://t.me/Git_IPTV
 
 (垃圾群) 蝴蝶影視 https://t.me/tvshare23
 
