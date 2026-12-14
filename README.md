@@ -52,9 +52,13 @@ okHttp/Mod-1.5.0.0
 
 (垃圾群) 蝴蝶影視 https://t.me/tvshare23
 
+freetv tg群https://t.me/freetv_chat
+
 ＋＋＋＋＋＋＋＋＋
 
 訂閱頻道
+
+freetv通知頻道 https://t.me/freetv_us_ci
 
 IPTV公益分享群:   @Git_IPTV
 
