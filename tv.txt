@@ -133,6 +133,8 @@ TBS NEWS DIG,https://www.youtube.com/live/Anr15FA9OCI
 日テレNEWS,https://www.youtube.com/watch?v=t9kwjZBLI-A
 福岡TNCニュースLIVE,https://www.youtube.com/watch?v=A76bj7NZSs0
 北海道函館山,https://www.youtube.com/watch?v=s--MDmshT3I
+北海道薄野十字路口,https://www.youtube.com/live/T8K4Lp_AY9s?si=hPNgpMPXwYMkpBCE
+
 北海道大通公園,https://www.youtube.com/watch?v=kfIQBC0hrII
 渋谷交差点,https://www.youtube.com/watch?v=dfVK7ld38Ys
 東京歌舞伎町1,https://www.youtube.com/watch?v=DjdUEyjx8GM
