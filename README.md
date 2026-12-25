@@ -65,7 +65,7 @@ freetv tg群https://t.me/freetv_chat
 
 freetv通知頻道 https://t.me/freetv_us_ci
 
-IPTV公益分享群:   @Git_IPTV
+IPTV公益分享群:   https://t.me/Git_IPTV
 
 蜂蜜影視  https://t.me/apk_Release
 
