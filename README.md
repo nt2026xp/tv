@@ -42,8 +42,8 @@ freetv tg群https://t.me/freetv_chat
 
 (垃圾群) tmxk 交流群 https://t.me/+rgxyQeDLtjcxM2U1
 
-(垃圾群) catvod https:/
-/t.me/www_catvod_com
+(垃圾群) catvod 
+https://t.me/www_catvod_com
 
 (垃圾群) 阿黃tv https://t.me/ahuangtv
 
