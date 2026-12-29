@@ -30,7 +30,7 @@ TVBS新聞,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 57怪奇物語,https://www.youtube.com/live/5sFglcMEm7I?si=1_HJxFTBF5sAQdZo
 
 飢餓遊戲》點閱人氣榜,https://www.youtube.com/watch?v=UJgN7q6jpns
-飢餓遊戲》一次播到飽,https://www.youtube.com/watch?v=6TsaEYaKueE
+飢餓遊戲》一次播到飽,https://www.youtube.com/watch?v=HOlP1Vff4Gg
 
 華視,http://211.23.95.147:18881/live/dtv18_h265.ts
 中視,http://211.23.95.147:18881/live/dtv1_h265.ts
