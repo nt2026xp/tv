@@ -270,7 +270,7 @@ parse=1
 202 經典卡通台,https://www.4gtv.tv/channel/4gtv-live022?set=1&ch=202  
 204 精選動漫台,https://www.4gtv.tv/channel/4gtv-live024?set=1&ch=204
 
-天光華視界,#genre#
+華視界,#genre#
 
 1綜合,webview://https://huashijie.tv/index.php/live/play/id/381.html
 2財經,webview://https://huashijie.tv/index.php/live/play/id/382.html
