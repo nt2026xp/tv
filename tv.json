@@ -10,6 +10,17 @@
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "sites": [
         {
+            "key": "瓜子影视",
+            "name": "🦋[影视]瓜子影视",
+            "type": 3,
+            "api": "https://sub.lytvs.top/pydl/瓜子影视.py?tk=cj_770e4794",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "",
+            "category": "综合"
+        },
+        {
             "key": "js_douban",
             "name": "🏡 蝴蝶影视纯净绿色专线 · 免风控(可分享亲友)",
             "type": 3,
@@ -47,17 +58,6 @@
             "name": "🦋[影视]可可追剧",
             "type": 3,
             "api": "https://sub.lytvs.top/pydl/可可追剧.py?tk=cj_770e4794",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "",
-            "category": "综合"
-        },
-        {
-            "key": "瓜子影视",
-            "name": "🦋[影视]瓜子影视",
-            "type": 3,
-            "api": "https://sub.lytvs.top/pydl/瓜子影视.py?tk=cj_770e4794",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
