@@ -341,7 +341,7 @@ parse=1
 204 精選動漫台,https://www.4gtv.tv/channel/4gtv-live024?set=1&ch=204
 
 柯南網頁,#genre#
-
+parse=1
 
 第1051話 替身京極真（中集）,webview://https://www.twxgct.com/user/page_direct?cartoon_id=mingzhentankenanguoyu-qingshangangchang&chapter_id=cUYXYhZgTb	
 第1052話 替身京極真（下集）,webview://https://www.twxgct.com/user/page_direct?cartoon_id=mingzhentankenanguoyu-qingshangangchang&chapter_id=Wi8mBn9LNh	
